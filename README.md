@@ -5,6 +5,10 @@
 
 I am an independent learner and builder exploring the future of intelligence through hands-on experimentation. My interests are human–AI collaboration, the difference between producing an answer and understanding it, reliable knowledge acquisition, and responsible adaptation to technological change. I want to understand what advanced AI can do, where its limits lie, and how people can remain meaningful contributors as those limits change.
 
+## Latest research update — December 30, 2026
+
+**[Lucas B. Project HS Restoration](research/hs-restoration/README.md)** is an ongoing human-directed, AI-assisted biomedical research case study. Since the original portfolio was prepared, the project has developed a versioned evidence ledger through Phase 79 (partial), with public-data analyses, clinical endpoint audits, reproducibility checks and explicit records of unresolved evidence. The updated project page includes concrete numerical examples, a runnable arithmetic demonstration and archive provenance. This is exploratory research, not a demonstrated cure or clinical trial.
+
 ## What I have worked on
 
 My personal three-computer experimental environment was developed through human-directed, AI-assisted software work. It has supported distributed local model evaluation, independently checkable reasoning tasks, experimental small-model adaptation, and quality gates intended to prevent unreliable candidates from replacing working systems. Its current supervisor role is separate from the earlier experimental training pipeline.
@@ -14,7 +18,8 @@ My personal three-computer experimental environment was developed through human-
 | Distributed experimentation | Three consumer computers; two CPU-oriented workers and one GPU workstation; task dispatch, status and independent checks documented internally. |
 | Local model evaluation | Exploratory synthetic reasoning tasks and separate holdout sets; evaluation formatting proved an important confound. |
 | Model adaptation | Experimental fitting performed; candidates rejected when accuracy declined or regressions appeared. No demonstrated general intelligence gain. |
-| Human–AI learning study | Proposed next research phase; no results yet. |
+| Human–AI learning study | Proposed research design; no results yet. |
+| HS Restoration | Ongoing applied human–AI research case study; versioned evidence, public-data computation and verification workflow. [See current progress](research/hs-restoration/README.md). |
 
 ## A lesson from the pilot
 
@@ -30,7 +35,7 @@ The project would use standard OpenAI API access, if approved, to conduct repeat
 
 ## Repository contents
 
-- [HS Restoration archive record](research/hs-restoration/README.md) — public project overview and verified archive integrity checkpoint; private working research is not included.
+- [HS Restoration research portfolio](research/hs-restoration/README.md) — research streams, concrete examples, human–AI workflow and verified archive checkpoint; private working research is not included.
 
 - `research/pilot-notes.md` — retrospective notes and caveats on prior experiments.
 - `research/human-ai-learning.md` — proposed single-participant research design and evaluation plan.
