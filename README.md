@@ -30,6 +30,8 @@ The project would use standard OpenAI API access, if approved, to conduct repeat
 
 ## Repository contents
 
+- [HS Restoration archive record](research/hs-restoration/README.md) — public project overview and verified archive integrity checkpoint; private working research is not included.
+
 - `research/pilot-notes.md` — retrospective notes and caveats on prior experiments.
 - `research/human-ai-learning.md` — proposed single-participant research design and evaluation plan.
 - `examples/score_learning.py` — runnable, dependency-free scoring example.
